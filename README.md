@@ -25,7 +25,7 @@ Lisez impérativement ces documents avant de coder :
 4. [`CONTRIBUTING.md`](CONTRIBUTING.md)
 
 ## Environnement de référence
-Le projet doit être développé et testé dans un environnement commun choisi par l'équipe avant la phase d'implémentation. Pour une première version POSIX, Linux ou WSL2 avec GCC et pthread est recommandé.
+Le projet doit être développé et testé dans un environnement commun choisi par l'équipe avant la phase d'implémentation. Pour une première version Linux ou WSL2 avec GCC et pthread est recommandé.
 Ne mélangez pas du code Winsock et du code POSIX dans un même module. Si Windows natif est retenu, une couche de compatibilité réseau devra être définie collectivement.
 
 ## Règle essentielle
