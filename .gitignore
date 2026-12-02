@@ -1,0 +1,24 @@
+# Compilation
+build/
+*.o
+*.a
+*.so
+*.out
+client
+server
+
+# Données et fichiers locaux
+storage/*
+!storage/.gitkeep
+tests/tmp/*
+!tests/tmp/.gitkeep
+
+# Éditeurs
+.vscode/
+.idea/
+*.swp
+*~
+
+# Système
+.DS_Store
+Thumbs.db
