@@ -38,3 +38,9 @@ Pas de fusion si :
 - les tests du module échouent ;
 - le contrat commun n'est pas respecté ;
 - des fichiers compilés, secrets ou données de test personnelles sont ajoutés.
+
+Résumé : ajout des headers d'interface de chaque membre dans include/
+Fichiers modifiés : include/client.h, config.h, errors.h, protocol.h, server.h, storage.h, transfer.h
+Tests exécutés : compilation des 7 headers ensemble (gcc -std=c11 -Wall -Wextra -Wpedantic), sans avertissement
+Risques / limites : signatures et codes d'erreur à valider par l'équipe ; config.h est une proposition (port 5000)
+Contrat public modifié ? Oui, première version des interfaces
